@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sigma Rhodium | Makeup Gallery</title>
+    <style>
+        body { 
+            font-family: 'Helvetica Neue', Arial, sans-serif; 
+            text-align: center; 
+            background-color: #1a1a1a; /* Dark background for a professional feel */
+            color: #fff;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        h1 { 
+            font-weight: 200;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 50px;
+        }
+
+        .gallery { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 20px; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+
+        .gallery img { 
+            width: 100%; 
+            height: 500px; 
+            object-fit: cover; 
+            border-radius: 2px;
+            filter: grayscale(20%);
+            transition: all 0.5s ease;
+        }
+
+        .gallery img:hover { 
+            filter: grayscale(0%);
+            transform: scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            margin-top: 60px;
+            opacity: 0.6;
+            font-size: 0.8em;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Makeup Gallery</h1>
+
+    <div class="gallery">
+        <img src="https://raw.githubusercontent.com/Sigma-Rhodium/makeupgallery/main/Image2.jpeg" alt="Makeup Portfolio 1">
+        <img src="https://raw.githubusercontent.com/Sigma-Rhodium/makeupgallery/main/Image4.jpeg" alt="Makeup Portfolio 2">
+        <img src="https://raw.githubusercontent.com/Sigma-Rhodium/makeupgallery/main/image3.jpeg" alt="Makeup Portfolio 3">
+        <img src="https://raw.githubusercontent.com/Sigma-Rhodium/makeupgallery/main/makeup1.jpeg" alt="Makeup Portfolio 4">
+    </div>
+
+    <footer>
+        &copy; 2026 Sigma Rhodium
+    </footer>
+
+</body>
+</html>
